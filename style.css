@@ -1,0 +1,375 @@
+/* ============================ */
+/* GLOBAL STYLES & VARIABLES    */
+/* ============================ */
+:root {
+    --primary-color: #5c618b;
+    --accent-color: #a90014;
+    --dark-charcoal: #333333;
+    --light-grey: #f4f4f4;
+    --border-grey: #dddddd;
+    --white-color: #ffffff;
+    --body-font: 'REM', sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--body-font);
+    color: var(--dark-charcoal);
+    line-height: 1.6;
+    background-color: var(--white-color);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+h1, h2, h3 {
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: var(--dark-charcoal);
+}
+
+h1 { font-size: 2.8rem; }
+h2 { font-size: 2.2rem; }
+h3 { font-size: 1.5rem; }
+
+p {
+    margin-bottom: 1rem;
+}
+
+a {
+    text-decoration: none;
+    color: var(--primary-color);
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--accent-color);
+}
+
+section {
+    padding: 60px 0;
+}
+
+section:nth-of-type(even) {
+    background-color: var(--light-grey);
+}
+
+.sub-headline {
+    font-size: 1.2rem;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 2rem;
+    color: #555;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: background-color 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.cta-button:hover {
+    background-color: var(--dark-charcoal);
+    color: var(--white-color);
+}
+
+.cta-button.accent-button {
+    background-color: var(--accent-color);
+}
+.cta-button.accent-button:hover {
+    background-color: #860010;
+}
+
+.placeholder-media, .placeholder-logo {
+    background-color: #e0e0e0;
+    border: 2px dashed var(--border-grey);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #666;
+    font-style: italic;
+    width: 100%;
+    border-radius: 5px;
+}
+
+/* ============================ */
+/* HEADER STYLES                */
+/* ============================ */
+.site-header {
+    background-color: var(--white-color);
+    border-bottom: 1px solid var(--border-grey);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo a {
+    font-size: 1.8rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.logo .logo-dfw {
+    color: var(--primary-color);
+}
+
+.logo .logo-remodel-team {
+    color: var(--dark-charcoal);
+}
+
+.primary-nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.primary-nav a {
+    font-weight: 700;
+    color: var(--dark-charcoal);
+    padding-bottom: 5px;
+    border-bottom: 2px solid transparent;
+}
+
+.primary-nav a:hover {
+    color: var(--primary-color);
+    border-bottom-color: var(--primary-color);
+}
+
+.header-contact {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.header-contact .phone-number {
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: var(--dark-charcoal);
+}
+
+.header-contact .phone-number i {
+    color: var(--primary-color);
+    margin-right: 5px;
+}
+
+.header-contact .security-lock {
+    font-size: 0.9rem;
+    color: #666;
+}
+.header-contact .security-lock i {
+    color: #28a745; /* Green lock */
+}
+
+/* ============================ */
+/* HOMEPAGE SECTION STYLES      */
+/* ============================ */
+.key-points {
+    margin: 2rem 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.key-points .point {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.key-points i {
+    font-size: 1.5rem;
+    color: var(--primary-color);
+    width: 30px;
+    text-align: center;
+}
+.key-points.horizontal {
+    flex-direction: row;
+    justify-content: space-around;
+    text-align: center;
+}
+.key-points.horizontal .point {
+    flex-direction: column;
+    gap: 10px;
+    max-width: 250px;
+}
+
+.featured-testimonial {
+    border-left: 4px solid var(--accent-color);
+    padding-left: 20px;
+    margin: 2rem 0;
+    font-style: italic;
+}
+.featured-testimonial blockquote {
+    font-size: 1.1rem;
+    color: #555;
+    margin-bottom: 0.5rem;
+}
+.featured-testimonial cite {
+    font-weight: 700;
+    font-style: normal;
+    color: var(--dark-charcoal);
+}
+
+/* Section 1: Hero */
+.hero-section .container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.hero-content { flex: 1; }
+.hero-image { flex: 1; }
+
+/* Section 2: Social Proof */
+.social-proof-section { text-align: center; }
+.social-proof-bar {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    padding: 20px;
+    border-radius: 8px;
+    margin: 2rem 0;
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+.social-proof-bar .publication-logo {
+    background: #fff;
+    color: #333;
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+
+/* Section 3: Statement */
+.statement-section .container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.statement-image { flex: 1; }
+.statement-content { flex: 1; }
+
+/* Section 4: Collaboration */
+.collaboration-section .container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.collaboration-content { flex: 1; }
+.collaboration-image { flex: 1; }
+
+/* Section 5: Story */
+.story-section { text-align: center; }
+
+/* Section 6: Education */
+.education-section .container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.education-image { flex: 1; }
+.education-content { flex: 1; }
+.featured-resource {
+    background: var(--white-color);
+    padding: 20px;
+    border-radius: 5px;
+    border: 1px solid var(--border-grey);
+    margin: 2rem 0;
+}
+
+/* ============================ */
+/* FOOTER STYLES                */
+/* ============================ */
+.site-footer-main {
+    background-color: var(--dark-charcoal);
+    color: var(--light-grey);
+    padding: 50px 0 20px;
+}
+
+.site-footer-main a {
+    color: var(--white-color);
+}
+.site-footer-main a:hover {
+    color: var(--primary-color);
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.footer-column h4 {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+    color: var(--white-color);
+    position: relative;
+    padding-bottom: 10px;
+}
+.footer-column h4::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 40px;
+    height: 2px;
+    background-color: var(--primary-color);
+}
+
+.footer-column p {
+    margin-bottom: 1rem;
+}
+.footer-column i {
+    margin-right: 10px;
+    color: var(--primary-color);
+}
+
+.footer-nav ul {
+    list-style: none;
+}
+.footer-nav li {
+    margin-bottom: 10px;
+}
+
+.credential-logos {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+.placeholder-logo {
+    width: 80px;
+    height: 80px;
+    background-color: #555;
+    border-color: #777;
+    color: #ccc;
+}
+
+.footer-copyright {
+    text-align: center;
+    border-top: 1px solid #555;
+    padding-top: 20px;
+    font-size: 0.9rem;
+}
